@@ -1,0 +1,186 @@
+[
+ {
+  "bars": 1250,
+  "assets": 20,
+  "mode": "hold",
+  "optimizer": null,
+  "gaps": false,
+  "vibe_s": 2.9,
+  "agora_s": 0.0283,
+  "speedup": 102,
+  "max_equity_gap": 4.440892098500626e-16,
+  "sharpe": [
+   0.5882657873281713,
+   0.5882657873281699
+  ],
+  "max_drawdown": [
+   -0.08180299066832933,
+   -0.08180299066832941
+  ],
+  "trades": [
+   740,
+   740
+  ]
+ },
+ {
+  "bars": 1250,
+  "assets": 20,
+  "mode": "rebalance",
+  "optimizer": null,
+  "gaps": false,
+  "vibe_s": 6.361,
+  "agora_s": 0.0344,
+  "speedup": 185,
+  "max_equity_gap": 4.440892098500626e-16,
+  "sharpe": [
+   0.40420846702607893,
+   0.4042084670260817
+  ],
+  "max_drawdown": [
+   -0.093207712605397,
+   -0.09320771260539706
+  ],
+  "trades": [
+   7087,
+   7087
+  ]
+ },
+ {
+  "bars": 1250,
+  "assets": 20,
+  "mode": "hold",
+  "optimizer": null,
+  "gaps": true,
+  "vibe_s": 2.484,
+  "agora_s": 0.036,
+  "speedup": 69,
+  "max_equity_gap": 4.440892098500626e-16,
+  "sharpe": [
+   0.2655065116701985,
+   0.26550651167019307
+  ],
+  "max_drawdown": [
+   -0.13494730283886092,
+   -0.1349473028388608
+  ],
+  "trades": [
+   752,
+   752
+  ]
+ },
+ {
+  "bars": 1250,
+  "assets": 20,
+  "mode": "rebalance",
+  "optimizer": null,
+  "gaps": true,
+  "vibe_s": 5.854,
+  "agora_s": 0.0431,
+  "speedup": 136,
+  "max_equity_gap": 4.440892098500626e-16,
+  "sharpe": [
+   0.10241632456385671,
+   0.10241632456385708
+  ],
+  "max_drawdown": [
+   -0.14631429658387013,
+   -0.14631429658387018
+  ],
+  "trades": [
+   7075,
+   7075
+  ]
+ },
+ {
+  "bars": 2500,
+  "assets": 50,
+  "mode": "hold",
+  "optimizer": null,
+  "gaps": false,
+  "vibe_s": 12.047,
+  "agora_s": 0.1071,
+  "speedup": 112,
+  "max_equity_gap": 8.881784197001252e-16,
+  "sharpe": [
+   0.07941774658107226,
+   0.07941774658107852
+  ],
+  "max_drawdown": [
+   -0.1393136648521784,
+   -0.13931366485217844
+  ],
+  "trades": [
+   3895,
+   3895
+  ]
+ },
+ {
+  "bars": 2500,
+  "assets": 50,
+  "mode": "rebalance",
+  "optimizer": null,
+  "gaps": false,
+  "vibe_s": 32.151,
+  "agora_s": 0.1425,
+  "speedup": 226,
+  "max_equity_gap": 6.661338147750939e-16,
+  "sharpe": [
+   -0.034699992917157745,
+   -0.0346999929171608
+  ],
+  "max_drawdown": [
+   -0.14846860299100825,
+   -0.14846860299100828
+  ],
+  "trades": [
+   39701,
+   39701
+  ]
+ },
+ {
+  "bars": 750,
+  "assets": 20,
+  "mode": "rebalance",
+  "optimizer": "risk_parity",
+  "gaps": false,
+  "vibe_s": 10.276,
+  "agora_s": 0.0266,
+  "speedup": 386,
+  "max_equity_gap": 0.001104517989198972,
+  "sharpe": [
+   -0.11948999726469887,
+   -0.12490975270779694
+  ],
+  "max_drawdown": [
+   -0.08753630910647703,
+   -0.08753654679724876
+  ],
+  "trades": [
+   6141,
+   6148
+  ]
+ },
+ {
+  "bars": 750,
+  "assets": 20,
+  "mode": "rebalance",
+  "optimizer": "max_sharpe",
+  "gaps": false,
+  "vibe_s": 9.512,
+  "agora_s": 0.0322,
+  "speedup": 295,
+  "max_equity_gap": 9.76443740419164e-07,
+  "sharpe": [
+   -0.09548025666899022,
+   -0.0954815418885541
+  ],
+  "max_drawdown": [
+   -0.11235065592689517,
+   -0.11235124474041869
+  ],
+  "trades": [
+   5056,
+   5056
+  ]
+ }
+]
